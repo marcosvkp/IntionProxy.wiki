@@ -78,7 +78,8 @@ function onEnable()
     manager.createTask("repeat", 5, true); // loop repeat in five seconds interval
 }
 
-function repeat()
+// handler is to cancel, example handler.cancel(); you cancel task
+function repeat(handler)
 {
     print("I am loop");
 }
