@@ -75,7 +75,7 @@ function SessionDataPacketSendEvent(event)
 ```javascript
 function onEnable()
 {
-    manager.createTask("repeat", 5, true); // loop
+    manager.createTask("repeat", 5, true); // loop repeat in five seconds interval
 }
 
 function repeat()
